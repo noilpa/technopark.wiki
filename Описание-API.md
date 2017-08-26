@@ -83,7 +83,7 @@
 
 #### Добавление элемента в таблицу
 
-`PUT /databases/heroes/victories/?first_fighter_identifier=12...`
+`POST /databases/heroes/victories/?first_fighter_identifier=12...`
 
 ```
 {
@@ -103,7 +103,18 @@
 
 #### Создание таблицы
 
-`PUT /databases/heroes/failures/?first_fighter_identifier=int&second_fighter_score=int...`
+`POST /databases/heroes/failures/`
+
+В теле запроса передается JSON следующего вида:
+```JSON
+[
+  {
+    "field" : "name",
+    "type" : "int64"
+  },
+  ...
+]
+```
 
 ```
 {
@@ -113,7 +124,7 @@
 
 #### Создание базы данных
 
-`PUT /databases/daydreamers/`
+`POST /databases/daydreamers/`
 
 ```
 {
