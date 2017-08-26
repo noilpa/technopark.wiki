@@ -61,9 +61,10 @@
 
 #### Запрос элементов таблицы с условием
 
-Поддерживаемые условия: >, <, >=, <=, ==
+Поддерживаемые условия: > (mt), < (lt), >= (mgt), <= (lgt), == (equ)
+Соединяются условия с помощью: and
 
-`GET /database/heroes/victories/?first_fighter_score>200&second_fighter_score<=400`
+`GET /database/heroes/victories/?first_fighter_score mt 200 and second_fighter_score lgt 400`
 
 ```
 [
