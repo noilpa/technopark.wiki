@@ -93,7 +93,7 @@ params["pass"] = "iloveamy"
 * Поддерживаемые условия: > (mt), < (lt), >= (mgt), <= (lgt), == (equ)
 * Соединяются условия с помощью: and
 
-`GET /database/heroes/victories/?first_fighter_score mt 200 and second_fighter_score lgt 400`
+`GET /database/heroes/victories/?q=first_fighter_score mt 200 and second_fighter_score lgt 400`
 
 ```
 [
