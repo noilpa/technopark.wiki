@@ -129,18 +129,8 @@ params["pass"] = "iloveamy"
 
 #### Создание таблицы
 
-`POST /databases/heroes/failures/`
+`POST /databases/heroes/failures/add/?fieldName=type&...`
 
-В теле запроса передается JSON следующего вида:
-```JSON
-[
-  {
-    "field" : "name",
-    "type" : "int64"
-  },
-  ...
-]
-```
 
 ```
 {
